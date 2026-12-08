@@ -2,6 +2,6 @@
 
 "Anticipating spatial conflicts between future renewable energy development and restoration priorities for Southern Mountain Caribou in British Columbia".
 
-This repository contains the raster data and R code for running the conservation value analysis from the study (section 2.4 "Quantifying potential conflict between renewable energy development and restoration priorities"). 
+This repository contains the raster data and R code for running the novel conservation value analysis approach from the study (section 2.4 "Quantifying potential conflict between renewable energy development and restoration priorities"). 
 
 For further questions about data or code please contact corresponding author Maya via email: maya.persram@outlook.com
