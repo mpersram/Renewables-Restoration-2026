@@ -1,4 +1,4 @@
-# Renewables-Restoration-2026
+Renewables-Restoration-2026
 
 "Anticipating spatial conflicts between future renewable energy development and restoration priorities for Southern Mountain Caribou in British Columbia".
 
